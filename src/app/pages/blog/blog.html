@@ -1,0 +1,32 @@
+<section class="hero">
+    <div class="container">
+        <div class="content">
+            <span class="tag">• BLOG •</span>
+            <h2>Latest News</h2>
+        </div>
+        <button class="btn-all-posts">See All Posts →</button>
+    </div>
+
+    <div class="blog-grid">
+        @for (post of posts; track post.titulo) {
+        <div class="blog-card">
+            <div class="card-image" [style.background-color]="post.color">
+                <span class="date">{{ post.date }}</span>
+                <img [src]="post.imagen" [alt]="post.titulo" />
+            </div>
+            <div class="card-body">
+                <div class="card-meta">
+                    <span> {{ post.categoria }}</span>
+                    <span>|</span>
+                    <span>{{ post.autor }}</span>
+                </div>
+                <h3>{{ post.titulo }}</h3>
+                <p>{{ post.descripcion }}</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </div>
+        }
+    </div>
+
+
+</section>

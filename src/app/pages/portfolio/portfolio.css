@@ -1,0 +1,14 @@
+.imgs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  grid-template-rows: repeat(2, auto);   
+  gap: 10px;                            
+  justify-items: center;  
+}
+
+.imgs .image img {
+  width: 450px;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+}

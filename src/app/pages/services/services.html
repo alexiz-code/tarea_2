@@ -1,0 +1,27 @@
+<section class="services-section">
+  <div class="container">
+
+    <div class="services-header">
+      <div class="services-title">
+        <span class="tag">• SERVICES •</span>
+        <h2>Services We Offer</h2>
+        <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit Omnis<br/>
+          Id Atque Dignissimos Repellat Quae Ullam.
+        </p>
+      </div>
+      <button class="btn-all-services">See All Services →</button>
+    </div>
+
+    <div class="services-grid">
+      @for (service of services; track service.titulo) {
+        <app-cart>
+          <div class="service-icon" [innerHTML]="service.icono"></div>
+          <h3 class="service-titulo">{{ service.titulo }}</h3>
+          <p class="service-desc">{{ service.descripcion }}</p>
+          <a href="#" class="read-more">Read More →</a>
+        </app-cart>
+      }
+    </div>
+
+  </div>
+</section>

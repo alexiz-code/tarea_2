@@ -1,0 +1,158 @@
+.services-section {
+  background-color: #060e1f;
+  padding: 70px 20px;
+  color: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.services-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 50px;
+}
+
+.services-title .tag {
+  color: #00c8ff;
+  font-size: 0.82rem;
+  letter-spacing: 2px;
+}
+
+.services-title h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin: 8px 0 12px;
+  color: white;
+}
+
+.services-title p {
+  color: #7a8fa6;
+  font-size: 0.88rem;
+  line-height: 1.7;
+  max-width: 420px;
+}
+
+.btn-all-services {
+  background-color: #00c8ff;
+  color: #060e1f;
+  border: none;
+  padding: 13px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.3s;
+}
+
+.btn-all-services:hover {
+  background-color: #00a8d6;
+}
+
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+
+.service-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #1e3a5f;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  color: #00c8ff;
+}
+
+.service-icon svg {
+  width: 28px;
+  height: 28px;
+  stroke: #00c8ff;
+}
+
+
+.service-titulo {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.service-desc {
+  font-size: 0.86rem;
+  color: #6e859e;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.read-more {
+  color: #00c8ff;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap 0.2s;
+}
+
+.read-more:hover {
+  gap: 10px;
+}
+
+
+.services-grid app-cart:first-child .service-card {
+  background: linear-gradient(135deg, #00c8ff, #0099cc);
+  border-color: transparent;
+}
+
+.services-grid app-cart:first-child .service-titulo {
+  color: white;
+}
+
+.services-grid app-cart:first-child .service-desc {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.services-grid app-cart:first-child .read-more {
+  color: white;
+}
+
+.services-grid app-cart:first-child .service-icon {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.services-grid app-cart:first-child .service-icon svg {
+  stroke: white;
+}
+
+@media (max-width: 960px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 580px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .services-title h2 {
+    font-size: 1.8rem;
+  }
+}
